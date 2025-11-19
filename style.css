@@ -1,0 +1,101 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     font-family: "Poppins", sans-serif;
+     background: #FDFDFD;
+     color: #353233;
+     padding-bottom: 40px;
+ }
+
+ header {
+     background: linear-gradient(135deg, #1A76FF, #1CC8FE);
+     color: white;
+     border-radius: 20px;
+     text-align: center;
+     font-size: 32px;
+     font-weight: 600;
+     letter-spacing: 1px;
+     text-transform: uppercase;
+     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+     padding: 20px 0;
+ }
+
+ .panel {
+     width: 90%;
+     margin: 40px auto;
+     padding: 28px;
+     border-radius: 16px;
+     background: #ffffff;
+     border: 1px solid #e5e5e5;
+     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+ }
+
+ .panel h3 {
+     font-size: 22px;
+     font-weight: 600;
+     margin-bottom: 18px;
+     color: #1A76FF;
+ }
+
+ label {
+     font-weight: 500;
+     color: #353233;
+     font-size: 15px;
+ }
+
+ input {
+     width: 100%;
+     margin: 8px 0 22px;
+     padding: 14px;
+     font-size: 16px;
+     background: #F5F8FF;
+     border: 1px solid #1A76FF;
+     color: #353233;
+     border-radius: 10px;
+     transition: 0.3s;
+ }
+
+ input:focus {
+     border-color: #1CC8FE;
+     outline: none;
+     box-shadow: 0 0 12px rgba(28, 200, 254, 0.45);
+ }
+
+ button {
+     padding: 14px 28px;
+     background: #FFF088;
+     color: #353233;
+     border: none;
+     font-weight: 700;
+     font-size: 16px;
+     cursor: pointer;
+     border-radius: 10px;
+     transition: 0.3s;
+ }
+
+ button:hover {
+     background: #FFEF66;
+     transform: translateY(-3px) scale(1.03);
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+ }
+
+ #map {
+     height: 460px;
+     margin: 40px auto;
+     width: 92%;
+     border-radius: 18px;
+     border: 2px solid #1A76FF;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+     overflow: hidden;
+ }
+
+ canvas {
+     width: 100%;
+     height: 300px;
+ }

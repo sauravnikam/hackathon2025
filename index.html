@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Logistics Optimization Dashboard</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>Logistics Management System</header>
+
+    <div class="panel">
+        <h3>Delivery Points</h3>
+
+        <label>Depot Location (lat,lng)</label>
+        <input id="depot" placeholder="28.7041,77.1025" />
+
+        <label>Add Delivery Point (lat,lng)</label>
+        <input id="point" placeholder="28.70,77.10" />
+
+        <button onclick="addPoint()">Add Point</button>
+        <button onclick="clearAll()">Clear All</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div class="panel">
+        <h3>Optimization</h3>
+        <button onclick="optimizeRoute()">Optimize Delivery Route</button>
+        <br><br>
+        <div>Total Distance: <span id="dist">0</span> km</div>
+        <div>Estimated Emissions: <span id="emission">0</span> g CO₂</div>
+    </div>
+
+    <div class="panel">
+        <h3>Analytics</h3>
+        <canvas id="chart"></canvas>
+    </div>
+
+
+    <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
